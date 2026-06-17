@@ -1,0 +1,157 @@
+.h2__skill {
+    margin: 30px;
+    text-align: center;
+    font-size: 2.3rem;
+}
+
+.skill__container {
+    background-color: #efd6d6;
+    padding: 20px 0;
+    border-radius: 50px;
+}
+
+.html__container {
+    width: 300px;
+    /* padding: 20px; */
+    background-color: #fff;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    border-radius: 50px;
+}
+
+.paragraf__html {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.html {
+    width: 270px;
+    padding: 20px;
+    background-color: #D8D2D6;
+    border-radius: 50px;
+}
+
+.css__container {
+    width: 300px;
+    background-color: #fff;
+    /* padding: 20px; */
+    margin: 0 auto;
+    margin-bottom: 20px;
+    border-radius: 50px;
+}
+
+.css {
+    width: 240px;
+    background-color: #D8D2D6;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.paragraf__css {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.flexbox {
+    width: 230px;
+    background-color: #D8D2D6;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+.adaptive {
+    width: 240px;
+    background-color: #D8D2D6;
+    padding: 20px;
+    border-radius: 50px;
+}
+
+@media screen and (min-width: 744px) {
+    .h2__skill {
+        font-size: 2.7rem;
+    }
+
+    .paragraf__css {
+        font-size: 2rem;
+        text-align: left;
+    }
+
+    .paragraf__html {
+        font-size: 2rem;
+        text-align: left;
+
+    }
+
+    .css__container {
+        width: 70%;
+        /* margin-right: 20px; */
+        margin-left: 0px;
+        margin-right: 0px;
+
+    }
+
+    .css {
+        width: 85%;
+        padding: 25px;
+    }
+
+    .html__container {
+        width: 70%;
+        margin-left: 0px;
+        display: flex;
+        margin-right: 0px;
+
+    }
+
+    .html {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .adaptive {
+        width: 80%;
+        padding: 25px;
+    }
+
+    .flexbox {
+        width: 80%;
+        padding: 25px;
+    }
+
+    .skill__container3 {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .paragraf__css {
+        width: 142px;
+    }
+
+    .paragraf__html {
+        width: 142px;
+    }
+}
+
+@media screen and (min-width: 1280px) and (max-width: 1920px) {
+    .paragraf__css {
+        font-size: 2.5rem;
+    }
+
+    .paragraf__html {
+        font-size: 2.5rem;
+    }
+
+    .html {
+        padding: 30px;
+
+    }
+
+    .css {
+        padding: 30px;
+
+    }
+
+    .h2__skill {
+        font-size: 3.4rem;
+    }
+}

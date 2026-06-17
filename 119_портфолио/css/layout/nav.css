@@ -1,0 +1,25 @@
+.nav__list {
+    padding-top: 81px;
+    padding-bottom: 338px;
+    font-family: var(--font-main);
+    color: white;
+    font-size: 1.5rem;
+    padding-right: 50px;
+}
+
+@media screen and (min-width: 744px) and (max-width: 1279px) {
+    .nav__list {
+        padding-bottom: 71px;
+        padding-top: 71px;
+        font-size: 2rem;
+
+    }
+}
+
+@media screen and (min-width: 1280px) and (max-width: 1920px) {
+    .nav__list {
+        font-size: 2.5rem;
+        padding-bottom: 71px;
+        padding-top: 71px;
+    }
+}

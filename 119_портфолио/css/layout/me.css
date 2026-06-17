@@ -1,0 +1,27 @@
+.h2__me{
+    text-align: center;
+    font-size: 2.3rem;
+}
+.paragraf__me{
+    font-size: 1.5rem;
+    text-align: center;
+}
+.me__container{
+    padding: 40px 0;
+}
+@media screen and (min-width: 744px) and (max-width: 1279px){
+    .h2__me{
+        font-size: 2.7rem;
+    }
+    .paragraf__me{
+        font-size: 2rem;
+    }
+}
+@media screen and (min-width: 1280px) and (max-width: 1920px){
+    .h2__me{
+        font-size: 3.4rem;
+    }
+    .paragraf__me{
+        font-size: 2.5rem;
+    } 
+}

@@ -1,0 +1,156 @@
+.h2__contacts {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 2.3rem;
+    color: white;
+}
+
+.paragraf__footer {
+    font-size: 1.5rem;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.paragraf__contacts {
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.tel {
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+.contacts__container {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer {
+    background-color: #D8D2D6;
+}
+
+.footer__container {
+    width: 100%;
+}
+
+.footer__title {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form__input {
+    /* color: white; */
+    padding: 10px;
+    box-shadow: 0px 10px 20px rgba(7, 7, 26, 0.15);
+    border-radius: 10px;
+    border: 0;
+    outline: 0;
+    margin-bottom: 20px;
+}
+
+.form__input::placeholder {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 143.2%;
+}
+
+.form__btn {
+    box-shadow: 0px 10px 20px rgba(7, 7, 26, 0.15);
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+}
+
+.footer_block {
+    padding: 20px;
+    backface-visibility: blur(10px);
+    border-radius: 30px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer__icon {
+    margin-right: 10px;
+
+}
+
+.footer__link {
+    display: flex;
+    align-items: center;
+    /* color: white; */
+}
+
+.foto__container {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.contact {
+    width: 50px;
+}
+
+@media screen and (min-width: 744px) and (max-width: 1279px) {
+    .h2__contacts {
+        font-size: 2.7rem;
+
+    }
+
+    .tel {
+        font-size: 2rem;
+    }
+
+    .paragraf__contacts {
+        font-size: 2rem;
+    }
+
+    .paragraf__footer {
+        font-size: 2rem;
+    }
+
+    .foto__container {
+        width: 210px;
+    }
+
+    .contact {
+        width: 70px;
+    }
+}
+
+@media screen and (min-width: 1280px) and (max-width: 1920px) {
+    .h2__contacts {
+        font-size: 3.2rem;
+
+    }
+
+    .tel {
+        font-size: 2.5rem;
+    }
+
+    .paragraf__contacts {
+        font-size: 2.5rem;
+    }
+
+    .paragraf__footer {
+        font-size: 2.5rem;
+    }
+
+    .foto__container {
+        width: 150px;
+    }
+
+    .contact {
+        width: 100px;
+    }
+}

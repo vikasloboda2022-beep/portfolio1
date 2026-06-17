@@ -1,0 +1,32 @@
+.hero{
+    background-image: url('../../img/sakura.jpg');
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+    padding-top: 301px;
+    padding-bottom: 275px;
+}
+.paragraf__header{
+    font-size: 1.8rem;
+    padding-left: 10px;
+}
+.h1__header{
+    font-size: 3rem;
+    padding-left: 10px;
+}
+@media screen and (min-width: 744px) and (max-width: 1279px){
+    .paragraf__header{
+        font-size: 2.5rem;
+    }
+    .h1__header{
+        font-size: 3.5rem;
+    }
+}
+@media screen and (min-width: 1280px) and (max-width: 1920px){
+    .paragraf__header{
+        font-size: 3rem;
+    }
+    .h1__header{
+        font-size: 4rem;
+    }
+}

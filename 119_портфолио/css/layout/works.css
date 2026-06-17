@@ -1,0 +1,67 @@
+.h2__works {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 2.3rem;
+
+}
+
+.h4__works1 {
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 30px;
+}
+
+.paragraf__works1 {
+    text-align: center;
+}
+
+.paragraf__work {
+    padding: 30px;
+}
+
+.img__works {
+    border-radius: 50px;
+}
+
+@media screen and (min-width: 744px) and (max-width: 1279px) {
+    .h2__works {
+        font-size: 2.7rem;
+    }
+
+    .h4__works1 {
+        font-size: 2rem;
+    }
+
+    .img__works {
+        width: 70%;
+    }
+}
+
+@media screen and (min-width: 1280px) and (max-width: 1920px) {
+    .img__works {
+        width: 100%;
+
+    }
+
+
+    .h2__works {
+        font-size: 3.4rem;
+    }
+
+    .h4__works1 {
+        font-size: 2.5rem;
+    }
+
+    .works__container1 {
+        display: flex;
+        justify-content: space-around;
+        padding: 50px;
+    }
+
+    .container__container {
+        font-family: var(--font-main);
+        width: 300px;
+        font-size: 1.2rem;
+    }
+
+}
